@@ -2,6 +2,7 @@
 
 Aplikasi presensi digital berbasis **Flutter** dan **Dart** dengan alur check-in, check-out, pengelolaan sesi oleh admin, serta pemantauan riwayat kehadiran.
 
+- **Live Web Demo:** https://muhammad-arqan-anabiel.github.io/smart-attendance-flutter/
 - **Created by:** Muhammad Arqan Anabiel El Shirazy
 - **Tech Stack:** Flutter, Dart, Firebase (Auth, Cloud Firestore, Realtime Database)
 - **Pengembangan:** Hasil vibe coding menggunakan **Gemini 4 Neon** (Effort: **Extra High**)

@@ -7,11 +7,18 @@ import 'screens/auth/login_screen.dart';
 import 'screens/auth/splash_screen.dart';
 import 'utils/app_theme.dart';
 
+/// Flag kompilasi opsional untuk mode demo web statis tanpa menginisialisasi Firebase.
+const bool _useDummyMode = bool.fromEnvironment(
+  'DUMMY_MODE',
+  defaultValue: false,
+);
+
 /// Titik masuk utama aplikasi Smart Attendance.
 /// Inisialisasi Firebase dipertahankan untuk Android/iOS/Web/Windows tanpa mengubah konfigurasi.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  if (kIsWeb || defaultTargetPlatform != TargetPlatform.linux) {
+  if (!_useDummyMode &&
+      (kIsWeb || defaultTargetPlatform != TargetPlatform.linux)) {
     await Firebase.initializeApp(
       options: DefaultFirebaseOptions.currentPlatform,
     );

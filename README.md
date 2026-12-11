@@ -6,6 +6,8 @@ Aplikasi presensi digital berbasis **Flutter** dan **Dart** dengan alur check-in
 - **Tech Stack:** Flutter, Dart, Firebase (Auth, Cloud Firestore, Realtime Database)
 - **Pengembangan:** Hasil vibe coding menggunakan **Gemini 4 Neon** (Effort: **Extra High**)
 
+![Smart Attendance Flyer](smart_attendance_flyer.png)
+
 ## Fitur Utama
 
 - **Dual Role (Admin & Participant):** Dashboard dan navigasi terpisah sesuai hak akses.
